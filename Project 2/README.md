@@ -134,7 +134,7 @@ The **Category** parameter is used to select a product category.
 Suggested repository structure:
 
 ``` text
-Executive-Sales-Dashboard/
+Project 2/
 ├── Executive Sales Dashboard Tableau.twb
 ├── Meesho_Style_Tableau_Practice.xlsx
 ├── dashboard-preview.png
