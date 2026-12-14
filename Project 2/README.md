@@ -7,7 +7,7 @@ sales performance and customer order activity.
 
 ## Dashboard Preview
 
-![Executive Sales Dashboard](Screenshot 2026-12-14 145751.png)
+![Executive Sales Dashboard](dashboard-preview.png)
 
 > Add the dashboard screenshot to the GitHub repository and name it
 > `dashboard-preview.png` so the preview above appears on the README.
