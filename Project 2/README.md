@@ -9,9 +9,6 @@ sales performance and customer order activity.
 
 ![Executive Sales Dashboard](dashboard-preview.png)
 
-> Add the dashboard screenshot to the GitHub repository and name it
-> `dashboard-preview.png` so the preview above appears on the README.
-
 ## Project Overview
 
 The main dashboard is titled **Executive Sales Dashboard**. It provides
